@@ -1,0 +1,4 @@
+# build output (the prebuilt DLL is published to GitHub Releases by .github/workflows/build.yml)
+dist/
+*.o
+*.obj
