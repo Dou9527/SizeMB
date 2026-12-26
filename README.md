@@ -17,7 +17,7 @@ Windows 10 的资源管理器「大小」列永远按 KB 显示：一个 2 GB �
 
 ## 安装
 
-1. 下载本仓库（`Code` → `Download ZIP`）并解压（也可以只在 Releases 页面下载 `sizemb.dll`）。
+1. 下载本仓库（`Code` → `Download ZIP`）并解压；或直接到 [Releases](../../releases/latest) 页面下载 `install.cmd`（想离线安装就再下载 `sizemb.dll`，两个文件放同一文件夹）。
 2. 右键 **`install.cmd`** → **以管理员身份运行**。
 3. 脚本会自动从 [Releases](../../releases/latest) 下载预编译的 `sizemb.dll`（仓库内不存二进制，由 GitHub Actions 从源码编译发布，可自行核对源码），然后：结束并重启资源管理器 → 把 `sizemb.dll` 复制到 `C:\Program Files\SizeMB\` → 写入注册表 → 启动资源管理器。
 4. 打开任意文件夹（详细信息视图），「大小」列即显示 `1.80 MB`、`561 KB` 这样的值。新开的窗口若仍显示 KB，按一次 F5 或等 1 秒。
@@ -91,7 +91,7 @@ build.cmd              从源码编译
 src/sizemb.cpp         全部源码（单文件，无第三方依赖）
 docs/preview.svg       效果对比图
 .github/workflows/build.yml
-                       GitHub Actions：用 MinGW-w64 编译并把 sizemb.dll 发布到 Release
+                       GitHub Actions：用 MinGW-w64 编译并把 sizemb.dll 和 install.cmd 发布到 Release
 ```
 
 ## 替代方案
@@ -100,7 +100,7 @@ docs/preview.svg       效果对比图
 
 ## English
 
-**SizeMB** makes the native "Size" column of Windows 10 File Explorer show human-readable units (`1.80 MB`, `561 KB`, `x.xx GB`) instead of always-KB (`1,854 KB`). Download the repo and right-click `install.cmd` → *Run as administrator*: it fetches the prebuilt DLL from the latest Release (built from source by GitHub Actions). Tested on Windows 10 22H2 (19045) x64 only; Windows 11 already has this natively. Uninstall with `uninstall.cmd`. MIT licensed.
+**SizeMB** makes the native "Size" column of Windows 10 File Explorer show human-readable units (`1.80 MB`, `561 KB`, `x.xx GB`) instead of always-KB (`1,854 KB`). Grab `install.cmd` from the latest Release (optionally with `sizemb.dll` in the same folder, for offline installs), right-click `install.cmd` → *Run as administrator*. Tested on Windows 10 22H2 (19045) x64 only; Windows 11 already has this natively. Uninstall with `uninstall.cmd`. MIT licensed.
 
 ## License
 
