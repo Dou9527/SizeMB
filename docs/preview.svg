@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="14">
+  <rect width="880" height="392" rx="10" fill="#f7f8fa"/>
+  <text x="28" y="34" font-size="15" font-weight="600" fill="#1f2328">Windows 10 资源管理器 · 详细信息视图「大小」列</text>
+
+  <!-- left: native -->
+  <g transform="translate(28,52)">
+    <rect width="400" height="316" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+    <rect width="400" height="34" rx="8" fill="#f0f3f6"/>
+    <rect y="18" width="400" height="16" fill="#f0f3f6"/>
+    <text x="16" y="23" font-weight="600" fill="#424a53">Windows 原生：固定按 KB</text>
+    <g fill="#1f2328">
+      <text x="16" y="62" font-weight="600" fill="#57606a">名称</text>
+      <text x="392" y="62" text-anchor="end" font-weight="600" fill="#57606a">大小</text>
+      <line x1="16" y1="72" x2="384" y2="72" stroke="#e1e4e8"/>
+      <text x="16" y="98">7z.dll</text><text x="392" y="98" text-anchor="end" fill="#cf222e">1,854 KB</text>
+      <text x="16" y="128">7z.exe</text><text x="392" y="128" text-anchor="end">561 KB</text>
+      <text x="16" y="158">7zFM.exe</text><text x="392" y="158" text-anchor="end">978 KB</text>
+      <text x="16" y="188">7zG.exe</text><text x="392" y="188" text-anchor="end">705 KB</text>
+      <text x="16" y="218">7-zip.chm</text><text x="392" y="218" text-anchor="end">124 KB</text>
+      <text x="16" y="248">7-zip.dll</text><text x="392" y="248" text-anchor="end" fill="#cf222e">99.5 KB</text>
+      <text x="16" y="278">History.txt</text><text x="392" y="278" text-anchor="end">12.1 KB</text>
+    </g>
+    <text x="16" y="302" font-size="12" fill="#8c959f">大文件永远是五六位数 KB，一眼看不出多大</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(436,190)">
+    <path d="M0 0 H36" stroke="#57606a" stroke-width="2"/>
+    <path d="M30 -7 L38 0 L30 7" fill="none" stroke="#57606a" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+
+  <!-- right: SizeMB -->
+  <g transform="translate(486,52)">
+    <rect width="366" height="316" rx="8" fill="#ffffff" stroke="#1f883d" stroke-width="1.5"/>
+    <rect width="366" height="34" rx="8" fill="#dafbe1"/>
+    <rect y="18" width="366" height="16" fill="#dafbe1"/>
+    <text x="16" y="23" font-weight="600" fill="#116329">安装 SizeMB：自动按 KB / MB / GB</text>
+    <g fill="#1f2328">
+      <text x="16" y="62" font-weight="600" fill="#57606a">名称</text>
+      <text x="358" y="62" text-anchor="end" font-weight="600" fill="#57606a">大小</text>
+      <line x1="16" y1="72" x2="350" y2="72" stroke="#e1e4e8"/>
+      <text x="16" y="98">7z.dll</text><text x="358" y="98" text-anchor="end" font-weight="600" fill="#116329">1.80 MB</text>
+      <text x="16" y="128">7z.exe</text><text x="358" y="128" text-anchor="end">561 KB</text>
+      <text x="16" y="158">7zFM.exe</text><text x="358" y="158" text-anchor="end">978 KB</text>
+      <text x="16" y="188">7zG.exe</text><text x="358" y="188" text-anchor="end">705 KB</text>
+      <text x="16" y="218">7-zip.chm</text><text x="358" y="218" text-anchor="end">124 KB</text>
+      <text x="16" y="248">7-zip.dll</text><text x="358" y="248" text-anchor="end">99.5 KB</text>
+      <text x="16" y="278">History.txt</text><text x="358" y="278" text-anchor="end">12.1 KB</text>
+    </g>
+    <text x="16" y="302" font-size="12" fill="#57606a">≥ 1 MB 自动变 MB，≥ 1 GB 自动变 GB</text>
+  </g>
+</svg>
